@@ -158,7 +158,11 @@ text is exactly the same with or without them:
   uncolored), so you can see at a glance which part of the map the fleet is
   in;
 - a **connection name** (a drone half way to a restricted zone) is dimmed, so
-  the 2-turn moves stand out.
+  the 2-turn moves stand out;
+- under every turn, a dimmed line shows **how full each hub is**
+  (`junction 2/2  path_a 1/1`), so bottlenecks are visible at a glance. It
+  is written to standard error, so the standard output keeps the exact
+  required format.
 
 Colors turn off automatically when the output goes to a file or a pipe, or
 when the `NO_COLOR` variable is set, so scripts always read the plain format.
