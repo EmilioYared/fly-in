@@ -182,4 +182,4 @@ The summary line gives the number of turns and the average turns per drone.
 
 ### How AI was used
 
-An AI was given the codebase, and prompted to refine the README file that I created.
+An AI was given the codebase, and prompted to refine the README file that I created and the generation of docstrings.
